@@ -468,7 +468,7 @@ Please note that unless stated otherwise, none of the libraries have stable API 
     \griditem {kquickimageeditor-index.html}{KQuickImageEditor} {
         QtQuick plugins for image editing UI
     }
-    \griditem {legacy/krita/html/index.html}{Krita} {
+    \griditem {kritalibkis-index.html}{Krita} {
         Scripting API for Krita
     }
     \griditem {legacy/libksane/html/index.html}{KSane} {
