@@ -486,7 +486,7 @@ Please note that unless stated otherwise, none of the libraries have stable API 
     \griditem {legacy/kunifiedpush/html/index.html}{KUnifiedPush} {
         UnifiedPush client components
     }
-    \griditem {legacy/kweathercore/html/index.html}{KWeatherCore} {
+    \griditem {kweathercore-index.html}{KWeatherCore} {
         Query weather data
     }
     \griditem {legacy/libkeduvocdocument/html/index.html}{LibKEduVocDocument} {
